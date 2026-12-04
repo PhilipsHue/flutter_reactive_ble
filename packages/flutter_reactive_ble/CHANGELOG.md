@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 5.6.0
 
 * Support built-in Kotlin, AGP 9.0+ and Android SDK 37 #934
