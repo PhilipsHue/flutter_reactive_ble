@@ -4,8 +4,10 @@ version: 5.5.0
 publish_to: 'none'
 
 environment:
-  sdk: '>=2.17.0 <4.0.0'
+  sdk: '>=3.6.0 <4.0.0'
   flutter: ">=2.0.0"
+
+resolution: workspace
 
 dependencies:
   flutter:
@@ -23,14 +25,6 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   functional_data_generator: ^1.1.2
-
-dependency_overrides:
-  flutter_reactive_ble:
-    path: ../packages/flutter_reactive_ble
-  reactive_ble_mobile:
-    path: ../packages/reactive_ble_mobile
-  reactive_ble_platform_interface:
-    path: ../packages/reactive_ble_platform_interface
 
 flutter:
   config:

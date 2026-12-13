@@ -2,8 +2,8 @@
 export PATH="$PATH:$FLUTTER_ROOT/.pub-cache/bin"
 export PATH="$PATH:$FLUTTER_ROOT/bin"
 
-dart pub global activate melos
+flutter pub get
 
-melos bootstrap
-melos run analyze
-melos run unittest
+dart run melos bootstrap
+dart run melos run analyze
+dart run melos run unittest

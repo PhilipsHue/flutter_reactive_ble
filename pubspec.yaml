@@ -1,7 +1,40 @@
 name: flutter_reactive_ble_workspace
+publish_to: none
 
 environment:
-  sdk: '>=2.17.0 <3.0.0'
+  sdk: ^3.9.0
+
+workspace:
+  - packages/flutter_reactive_ble
+  - packages/reactive_ble_mobile
+  - packages/reactive_ble_platform_interface
+  - example
+
 dev_dependencies:
   flutter_lints: ^1.0.4
-  melos: ^3.1.0
+  melos: ^8.11.0
+
+melos:
+  scripts:
+    analyze: melos exec -- flutter analyze
+
+    format: melos exec -- flutter format .
+
+    get: melos exec -- flutter pub get
+
+    upgrade: melos exec -- flutter packages upgrade
+
+    unittest:
+      run: melos exec -- flutter test
+
+    generate:
+      run: melos run generate:dart && melos run generate:flutter
+      description: Build all generated files for Dart & Flutter packages in this project.
+
+    generate:dart:
+      run: melos exec -c 1 --depends-on="build_runner" --no-flutter -- "dart run build_runner build --delete-conflicting-outputs"
+      description: Build all generated files for Dart packages in this project.
+
+    generate:flutter:
+      run: melos exec -c 1 --depends-on="build_runner" --flutter -- "flutter pub run build_runner build --delete-conflicting-outputs"
+      description: Build all generated files for Flutter packages in this project.
