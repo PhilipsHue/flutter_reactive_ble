@@ -40,6 +40,12 @@ jobs:
             -keysize 2048 \
             -validity 10000
         
+      - name: Install Melos
+        uses: bluefireteam/melos-action@v3
+        with:
+          melos-version: '8.11.0'
+          run-bootstrap: 'false'
+
       - name: Quality checks monorepo
         run: |
           ./bin/quality_checks.sh
