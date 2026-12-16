@@ -7,6 +7,8 @@ environment:
   sdk: ^3.11.0
   flutter: ">=3.44.0"
 
+resolution: workspace
+
 dependencies:
   flutter:
     sdk: flutter
@@ -19,10 +21,6 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   mockito: ^5.0.14
-
-dependency_overrides:
-  reactive_ble_platform_interface:
-    path: ../reactive_ble_platform_interface
 
 flutter:
   config:

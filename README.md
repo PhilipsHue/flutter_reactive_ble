@@ -9,10 +9,10 @@ Feel free to open an new issue or a pull request to make this project better
 
 ## Setup
 
-This project uses melos to manage all the packages inside this repo.
+This project uses melos and [pub workspaces](https://dart.dev/tools/pub/workspaces) to manage all the packages inside this repo.
 
-Install melos: `dart pub global activate melos`
-Setup melos to point to the dependencies in your local folder: `melos bootstrap`
+Install melos: `dart pub global activate melos` (or use `dart run melos`, since melos is a dev dependency of the workspace)
+Install the dependencies of all the packages in the workspace: `melos bootstrap`
 
 ### Android
 
